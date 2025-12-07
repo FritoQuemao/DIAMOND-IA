@@ -8,7 +8,7 @@ import json
 from datetime import datetime
 
 # Configuración del bot
-TOKEN = 'MTQ0NzAxMDAzNjAyMTg1ODM1NQ.G_lZjd.MGZZDBZbhHm1bDXWNk1LMpSjEDVr2KBClFKWwM'
+TOKEN = 'MTQ0NzAxMDAzNjAyMTg1ODM1NQ.GevDlO.xOKhBuLRPS0z8lOK76oA_WLigYDtUk_m5j6J9Y'
 TARGET_CHANNEL_ID = 1447031600603992166
 
 # Configuración de Gemini API (usa cualquiera de tus keys)
@@ -466,4 +466,5 @@ if __name__ == "__main__":
         print("❌ ERROR: Token inválido. Genera uno nuevo en Discord Developer Portal")
         print("🔗 https://discord.com/developers/applications")
     except Exception as e:
+
         print(f"❌ Error inesperado: {e}")
